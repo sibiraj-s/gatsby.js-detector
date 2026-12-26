@@ -34,20 +34,20 @@
     "prepare": "is-ci || husky"
   },
   "devDependencies": {
-    "@babel/core": "^8.0.6",
-    "@babel/preset-env": "^8.0.6",
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "babel-loader": "^10.1.1",
     "copy-webpack-plugin": "^14.0.0",
     "husky": "^9.1.7",
     "is-ci": "^4.1.0",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.7.1",
     "merge-json-webpack-plugin": "^6.2.1",
-    "oxlint": "^1.86.0",
-    "puppeteer": "^25.12.0",
-    "web-ext": "^10.8.0",
-    "webpack": "^5.111.1",
-    "webpack-cli": "^7.2.3"
+    "oxlint": "^1.99.0",
+    "puppeteer": "^26.3.0",
+    "web-ext": "^10.10.0",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0"
   }
 }
